@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: hello-world-worker
+owner: your-username
+package: .

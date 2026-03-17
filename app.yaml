@@ -1,0 +1,5 @@
+name: hello-world-worker
+app_id: da_KgYIZt9UWxyM
+owner: abcdqwerxsa
+package: .
+kind: wasmer.io/App.v0

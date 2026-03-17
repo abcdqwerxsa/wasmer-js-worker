@@ -1,0 +1,20 @@
+# 方法1: 使用 ENV 变量配置 (官方模板风格)
+[package]
+name = "your-username/hello-world-worker"
+version = "0.1.0"
+description = "Hello World JS Worker - Method 1"
+
+[dependencies]
+"wasmer/winterjs" = "1.2.0"
+
+[fs]
+"/src" = "./src"
+
+[[command]]
+name = "script"
+module = "wasmer/winterjs:winterjs"
+runner = "https://webc.org/runner/wasi"
+
+[command.annotations.wasi]
+env = ["JS_PATH=/src/index.js"]
+main-args = ["/src/index.js"]
